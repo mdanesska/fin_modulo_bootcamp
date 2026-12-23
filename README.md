@@ -124,7 +124,7 @@ La función reutilizable `limpiar()` aplica el mismo proceso a los dos países. 
 ## 🚀 Cómo ejecutarlo
 
 1. Descarga los microdatos de España e Italia 2024 desde el [portal de Enterprise Surveys](https://www.enterprisesurveys.org) (requiere registro).
-2. Abre `Proyecto_final_modulo_GRAFICOS_ULTIMO_2.ipynb` en Google Colab.
+2. Abre `Proyecto_final_modulo_2_FINAL.ipynb` en Google Colab.
 3. Sube a `/content/` los archivos `Spain-2024-full-data.dta` e `Italy-2024-full-data.dta`.
 4. Selecciona **Entorno de ejecución → Reiniciar sesión y ejecutar todo**.
 
